@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "expo-loader-status",
+    "slug": "expo-loader-status",
+    "scheme": "expoloaderstatus",
+    "web": { "output": "server" },
+    "plugins": ["expo-router"]
+  }
+}
