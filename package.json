@@ -4,8 +4,8 @@
   "private": true,
   "main": "expo-router/entry",
   "scripts": {
-    "start": "expo start",
-    "build": "expo export --platform web",
+    "start": "expo start --clear",
+    "build": "expo export --platform web --clear",
     "serve": "expo serve"
   },
   "dependencies": {
